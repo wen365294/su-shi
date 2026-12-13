@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>苏轼 · 一生行迹</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "SimSun", sans-serif;
+        }
+        body {
+            background-color: #fff0f7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            background: #ffe6f2;
+            border-radius: 24px;
+            padding: 24px;
+            border: 3px solid #ff88bb;
+        }
+        .avatar-box {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .avatar {
+            width: 220px;
+            height: 220px;
+            border-radius: 20px;
+            border: 3px solid #ff77aa;
+            object-fit: cover;
+        }
+        h1 {
+            color: #d63384;
+            margin-top:12px;
+        }
+        .desc {
+            color:#b84482;
+            margin-bottom:24px;
+        }
+        .card {
+            background:#ffffff;
+            border:2px solid #ffb8d6;
+            border-radius:16px;
+            padding:16px;
+            margin-bottom:14px;
+        }
+        .card h3 {
+            color:#b83b78;
+            margin-bottom:8px;
+        }
+        img,video,audio {
+            width:100%;
+            border-radius:12px;
+        }
+        .source-note {
+            margin-top:20px;
+            font-size:13px;
+            color:#884466;
+            text-align:center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部画像 -->
+        <div class="avatar-box">
+            < img class="avatar" src="portrait.jpg" alt="苏轼画像">
+            <h1>苏轼</h1>
+            <div class="desc">北宋文学家 · 一生行迹</div>
+        </div>
+
+        <!-- 生平简介 -->
+        <div class="card">
+            <h3>生平简介</h3>
+            <p>后面你把查好、核对无误的苏轼生平粘贴在这里。</p >
+        </div>
+
+        <!-- 足迹地图 -->
+        <div class="card">
+            <h3>一生足迹地图</h3>
+            < img src="map.png" alt="苏轼足迹图">
+        </div>
+
+        <!-- 自述视频 -->
+        <div class="card">
+            <h3>人物自述视频</h3>
+            <video controls>
+                <source src="story.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- 背景音乐 -->
+        <div class="card">
+            <h3>主题配乐</h3>
+            <audio controls>
+                <source src="bgmusic.mp3" type="audio/mpeg">
+            
+        </div>
+
+        <div class="source-note">
+            资料来源：《宋史》、中华书局苏轼文集等权威文献
+        </div>
+    </div>
+</body>
+</html>
